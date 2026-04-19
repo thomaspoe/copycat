@@ -1,3 +1,38 @@
+# Polycopy
+
+A local Next.js dashboard that watches a target Polymarket wallet and automatically copies trades into your Polymarket account.
+
+## Setup
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Create `.env.local`:
+
+```bash
+POLYMARKET_PRIVATE_KEY=0x...
+POLYMARKET_FUNDER_ADDRESS=0x...
+NEXT_PUBLIC_POLYGON_RPC_URL=https://polygon-rpc.com
+NEXT_PUBLIC_TARGET_WALLET=0x68c24bf4a8ad4d79a6fe4b8eec6f93a02dfd1711
+CLOB_API_URL=https://clob.polymarket.com
+DATA_API_URL=https://data-api.polymarket.com
+```
+
+3. One-time allowances (required before trading):
+
+```bash
+npx ts-node scripts/setup-allowances.ts
+```
+
+4. Run the dashboard:
+
+```bash
+npm run dev
+```
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
